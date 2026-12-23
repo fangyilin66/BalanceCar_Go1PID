@@ -1,11 +1,6 @@
 # IAR 编译输出与浏览数据库（体积大，不入库）
-Debug/
-Release/
-Exe/
-Obj/
-List/
-*.pbi
-*.pbd
-*.pbw
-*.xcl
-*.o
+/Debug/
+/Release/
+/Exe/
+/Obj/
+/List/

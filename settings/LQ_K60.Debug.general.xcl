@@ -1,0 +1,17 @@
+"D:\IAR\IAR\arm\bin\armPROC.dll" 
+
+"D:\IAR\IAR\arm\bin\armJLINK.dll" 
+
+"D:\ZI_KONG_keshe\BalanceCar_Go1PID\BalanceCar_Go1PID\Debug\Exe\c.out" 
+
+--plugin="D:\IAR\IAR\arm\bin\armbat.dll" 
+
+--device_macro="D:\IAR\IAR\arm/config/debugger/NXP/Kxx.dmac" 
+
+--device_macro="D:\IAR\IAR\arm/config/debugger/NXP/Kxx_Trace.dmac" 
+
+--flash_loader="D:\IAR\IAR\arm/config/flashloader/NXP/FlashK60Dxxx128K.board" 
+
+
+
+
